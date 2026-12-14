@@ -14,7 +14,7 @@ app.use(cors({
     origin: process.env.CORS_ORIGIN
 }));
 app.use(express.json());
-
+const __dirname = import.meta.dirname;
 const publicFolder = path.join(__dirname, 'public');
 app.use(express.static(publicFolder));
 

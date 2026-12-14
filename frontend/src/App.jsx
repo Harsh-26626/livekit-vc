@@ -3,7 +3,7 @@ import { LiveKitRoom, VideoConference } from '@livekit/components-react';
 import '@livekit/components-styles';
 
 // Local LiveKit server WebSocket URL and Express backend URL
-const LIVEKIT_URL = `ws://${window.location.host}`;
+const LIVEKIT_URL = `wss://${window.location.host}`;
 const BACKEND_URL = '/api';
 
 export default function App() {
