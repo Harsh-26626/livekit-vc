@@ -5,4 +5,4 @@ services:
     network_mode: host
     restart: unless-stopped
     volumes:
-      - ./livekit.yaml:etc/livekit.yaml:ro
+      - ./livekit.yaml:/etc/livekit.yaml:ro
