@@ -1,0 +1,11 @@
+port: 7880
+bind_addresses:
+  - "0.0.0.0"
+
+rtc:
+  tcp_port: 7881
+  udp_port: 7882
+  use_external_ip: true
+
+keys:
+  devkey: "c793e975f7690fbe851e517dfb61e5c1cee6e9282928a4d60ec56902b9a8dbb0ba26b30542c5ad3fc27e62614c267ee91010221ebdbfab26875a3a71510af580"
