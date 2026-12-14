@@ -8,7 +8,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const LIVEKIT_API_KEY = 'devkey';
-const LIVEKIT_API_SECRET = 'secret';
+const LIVEKIT_API_SECRET = process.env.LIVEKIT_SECRET;
 
 app.use(cors({
     origin: process.env.CORS_ORIGIN
